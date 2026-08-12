@@ -1,0 +1,9 @@
+# Production Dependencies
+# Add your package requirements here, e.g.
+# pandas>=2.0.0
+# requests>=2.31.0
+
+# Development Dependencies
+pytest>=8.0.0
+pytest-cov>=4.1.0
+ruff>=0.3.0
